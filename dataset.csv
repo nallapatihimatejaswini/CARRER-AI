@@ -1,0 +1,13 @@
+python,machine_learning,sql,pandas,numpy,tensorflow,statistics,react,javascript,nodejs,html,css,java,api,fastapi,linux,docker,aws,git,kubernetes,ci_cd,career
+1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Machine Learning Engineer
+1,1,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Data Scientist
+1,0,1,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,Backend Developer
+0,0,1,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,Full Stack Developer
+0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,Frontend Developer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,DevOps Engineer
+1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,Machine Learning Engineer
+1,1,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,Data Scientist
+1,0,1,0,0,0,0,0,0,1,0,0,1,1,1,0,0,0,1,0,0,Backend Developer
+0,0,1,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,1,0,0,Full Stack Developer
+0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,1,0,0,Frontend Developer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,DevOps Engineer
